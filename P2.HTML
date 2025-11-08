@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica - Programación Web III</title>
+    <link rel="stylesheet" href="P2.CSS">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calculadora Científica</h1>
+            <p class="subtitle">Programación Web III - P2 Aplicando JavaScript Básico</p>
+        </header>
+
+        <div class="calculadoras-grid">
+            <!-- Problema 1: Suma de tres valores -->
+            <div class="calc-card">
+                <h2>1. Suma de Tres Valores</h2>
+                <p style="color: #666; margin-bottom: 15px;">Este programa suma tres números constantes predefinidos.</p>
+                <button onclick="calcularSumaTres()">Calcular Suma</button>
+                <div id="resultado1" class="resultado"></div>
+            </div>
+
+            <!-- Problema 2: Cuadrado de un número -->
+            <div class="calc-card">
+                <h2>2. Cuadrado de un Número</h2>
+                <div class="input-group">
+                    <label for="numero">Ingrese un número entero:</label>
+                    <input type="number" id="numero" placeholder="Ej: 7">
+                </div>
+                <button onclick="calcularCuadrado()">Calcular Cuadrado</button>
+                <div id="resultado2" class="resultado"></div>
+            </div>
+
+            <!-- Problema 3: Promedio de calificaciones -->
+            <div class="calc-card">
+                <h2>3. Promedio de Calificaciones</h2>
+                <div class="input-group">
+                    <label for="nombreEstudiante">Nombre del estudiante:</label>
+                    <input type="text" id="nombreEstudiante" placeholder="Ej: Jose Williams">
+                </div>
+                <div class="input-group">
+                    <label for="calif1">Calificación 1:</label>
+                    <input type="number" id="calif1" placeholder="0-100" step="0.01">
+                </div>
+                <div class="input-group">
+                    <label for="calif2">Calificación 2:</label>
+                    <input type="number" id="calif2" placeholder="0-100" step="0.01">
+                </div>
+                <div class="input-group">
+                    <label for="calif3">Calificación 3:</label>
+                    <input type="number" id="calif3" placeholder="0-100" step="0.01">
+                </div>
+                <button onclick="calcularPromedio()">Calcular Promedio</button>
+                <div id="resultado3" class="resultado"></div>
+            </div>
+
+            <!-- Problema 4: Conversión de unidades -->
+            <div class="calc-card">
+                <h2>4. Conversión de Unidades (Metros)</h2>
+                <div class="input-group">
+                    <label for="metros">Ingrese valor en metros:</label>
+                    <input type="number" id="metros" placeholder="Ej: 500" step="0.01">
+                </div>
+                <button onclick="convertirMetros()">Convertir Unidades</button>
+                <div id="resultado4" class="resultado"></div>
+            </div>
+
+            <!-- Problema 5: Comparación de dos valores -->
+            <div class="calc-card">
+                <h2>5. Comparación de Dos Valores</h2>
+                <div class="input-group">
+                    <label for="valor1">Primer número:</label>
+                    <input type="number" id="valor1" placeholder="Ej: 15" step="0.01">
+                </div>
+                <div class="input-group">
+                    <label for="valor2">Segundo número:</label>
+                    <input type="number" id="valor2" placeholder="Ej: 8" step="0.01">
+                </div>
+                <button onclick="compararValores()">Comparar Valores</button>
+                <div id="resultado5" class="resultado"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>Programación Web III (2229)</strong></p>
+            <p>Facultad de Informática, Electrónica y Comunicaciones</p>
+        </footer>
+    </div>
+
+    <script src="P2.js"></script>
+</body>
+</html>
