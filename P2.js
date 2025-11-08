@@ -9,21 +9,10 @@
  * Genera tres números aleatorios distintos y calcula su suma
  */
 function calcularSumaTres() {
-    // Generamos tres valores constantes aleatorios distintos entre 1 y 50
-    let valor1, valor2, valor3;
-    
-    // Generamos el primer valor
-    valor1 = Math.floor(Math.random() * 50) + 1;
-    
-    // Generamos el segundo valor asegurándonos que sea diferente al primero
-    do {
-        valor2 = Math.floor(Math.random() * 50) + 1;
-    } while (valor2 === valor1);
-    
-    // Generamos el tercer valor asegurándonos que sea diferente a los anteriores
-    do {
-        valor3 = Math.floor(Math.random() * 50) + 1;
-    } while (valor3 === valor1 || valor3 === valor2);
+    // Definimos tres valores constantes
+    const valor1 = 12;
+    const valor2 = 18;
+    const valor3 = 14;
     
     // Calculamos la suma
     const suma = valor1 + valor2 + valor3;
@@ -35,6 +24,7 @@ function calcularSumaTres() {
     resultado.innerHTML = `<p>La suma de los valores constantes (${valor1} + ${valor2} + ${valor3}) es: <strong>${suma}</strong></p>`;
     resultado.classList.add('success');
 }
+
 
 /**
  * Problema 2: Cuadrado de un número
